@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Start-Process -FilePath \"cmd.exe\" -ArgumentList \"/c cd /d E:\\\\Projects\\\\CAPSTONE\\\\backend && venv\\\\Scripts\\\\python.exe -m uvicorn app.main:app --port 8000 --reload > uvicorn.log 2>&1\" -WindowStyle Normal)",
+      "PowerShell(Get-Process -Name \"python\" -ErrorAction SilentlyContinue)"
+    ]
+  }
+}
